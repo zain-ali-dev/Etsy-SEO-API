@@ -1,4 +1,6 @@
-# eStats API & MCP: developer docs and examples
+# Etsy SEO API & MCP Server
+
+**Developer docs and examples for the [eStats](https://estats.info) Etsy SEO API and MCP server.**
 
 Use every [eStats](https://estats.info) Etsy research, AI and image tool from your own code and AI agents:
 keyword research, competitor shops, listing SEO, tag generation, AI product images, **SynthID removal**, background removal, automations and more.
@@ -26,6 +28,15 @@ keyword research, competitor shops, listing SEO, tag generation, AI product imag
 | [Examples](examples/) | Ready-to-run code: Python, JavaScript, PHP, Go, Ruby, cURL, MCP clients, AI agents |
 
 ## Quick start
+
+Get the examples:
+
+```bash
+git clone https://github.com/zain-ali-dev/etsy-seo-api.git
+cd etsy-seo-api/examples
+```
+
+Then:
 
 1. Sign up at [estats.info](https://estats.info/register) on a plan that includes API access ([pricing](https://estats.info/pricing)).
 2. Open **[API Keys & MCP](https://estats.info/api-keys)**, type a name and click **Create key**. Copy the `est_…` key: it is shown only once.
