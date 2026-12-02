@@ -1,0 +1,20 @@
+# Secrets: never commit API keys
+.env
+.env.*
+!.env.example
+*.key
+
+# Dependencies and build output
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+vendor/
+/examples/go/estats-api-go
+
+# Editors / OS
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/mcp.json.example

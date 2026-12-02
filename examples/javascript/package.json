@@ -1,0 +1,12 @@
+{
+  "name": "estats-api-examples",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "eStats REST API and MCP examples for Node.js 18+",
+  "scripts": {
+    "examples": "node examples.mjs"
+  },
+  "engines": { "node": ">=18" },
+  "license": "MIT"
+}
