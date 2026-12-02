@@ -32,8 +32,8 @@ keyword research, competitor shops, listing SEO, tag generation, AI product imag
 Get the examples:
 
 ```bash
-git clone https://github.com/zain-ali-dev/etsy-seo-api.git
-cd etsy-seo-api/examples
+git clone https://github.com/zain-ali-dev/Etsy-SEO-API.git
+cd Etsy-SEO-API/examples
 ```
 
 Then:
