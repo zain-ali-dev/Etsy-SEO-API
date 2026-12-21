@@ -71,7 +71,7 @@ eStats is an independent tool for Etsy sellers. It is not made by or affiliated 
 | `find_competitor_shops` | Leading Etsy shops for a search phrase | no |
 | `product_research` | Best-selling listings for a product idea or niche | no |
 | `shop_finder_ideas` | Etsy shops filtered by sales, reviews and shop age | no |
-| `check_rank` | Where a listing ranks in Etsy search for a keyword (top 150) | no |
+| `check_rank` | Where a listing ranks in Etsy search for a keyword (top 150); starts tracking the pair if needed | yes |
 | `list_rank_tracking` | The user's tracked listing and keyword pairs with position history | no |
 | `generate_tags` | Up to 13 Etsy tags for a product idea or listing | no |
 | `generate_seo_meta` | Title, alternate titles, description, meta description and 13 tags with a score | no |
