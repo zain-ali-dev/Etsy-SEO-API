@@ -3,7 +3,7 @@
   "mcpServers": {
     "estats": {
       "type": "streamable-http",
-      "url": "https://estats.info/mcp",
+      "url": "https://estats.info/mcp/directory",
       "extensions": {
         "com.openai": {
           "auth": {
@@ -14,7 +14,7 @@
             "client": {
               "mode": "dcr"
             },
-            "resource": "https://estats.info/mcp",
+            "resource": "https://estats.info/mcp/directory",
             "baseScopes": [
               "mcp"
             ]

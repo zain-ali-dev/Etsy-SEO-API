@@ -4,7 +4,7 @@
   "description": "eStats Etsy SEO tools over MCP: keyword research, SERP and shop analysis, listing titles and tags and product research.",
   "mcpServers": {
     "estats": {
-      "httpUrl": "https://estats.info/mcp"
+      "httpUrl": "https://estats.info/mcp/directory"
     }
   }
 }

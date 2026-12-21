@@ -13,7 +13,7 @@ codex plugin marketplace add zain-ali-dev/Etsy-SEO-API
 ```
 
 **ChatGPT:** install **Etsy SEO by eStats** from the ChatGPT plugin directory once it's listed there. Until then, add
-`https://estats.info/mcp` as a custom connector (see the [MCP setup guide](https://github.com/zain-ali-dev/Etsy-SEO-API/blob/main/docs/mcp.md#chatgpt-connectors)).
+`https://estats.info/mcp/directory` as a custom connector (see the [MCP setup guide](https://github.com/zain-ali-dev/Etsy-SEO-API/blob/main/docs/mcp.md#chatgpt-connectors)).
 
 ## Sign in
 
