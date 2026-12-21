@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-  "name": "etsy-seo-api",
+  "name": "estats-etsy-seo",
   "version": "1.0.0",
-  "description": "eStats Etsy SEO tools over MCP: keyword research, SERP and shop analysis, listing titles and tags, product research, image generation and more (34 tools).",
+  "description": "eStats Etsy SEO tools over MCP: keyword research, SERP and shop analysis, listing titles and tags and product research.",
   "author": {
     "name": "eStats",
     "url": "https://estats.info"
@@ -20,9 +20,9 @@
   "extensions": {
     "com.openai": {
       "interface": {
-        "displayName": "eStats Etsy SEO",
+        "displayName": "Etsy SEO by eStats",
         "shortDescription": "Etsy keyword, shop and listing research",
-        "longDescription": "eStats Etsy SEO tools over MCP: keyword research, SERP and shop analysis, listing titles and tags, product research, image generation and more (34 tools).",
+        "longDescription": "eStats Etsy SEO tools over MCP: keyword research, SERP and shop analysis, listing titles and tags and product research.",
         "developerName": "eStats",
         "category": "Productivity",
         "capabilities": [

@@ -1,12 +1,12 @@
-# eStats Etsy SEO plugin
+# Etsy SEO by eStats
 
-Connects your AI assistant to the [eStats](https://estats.info) MCP server, which gives it 34 Etsy SEO tools:
-keyword research, search results and shop analysis, listing titles and tags, product research, trending keywords,
-image generation and more.
+Connects your AI assistant to the [eStats](https://estats.info) MCP server, which gives it Etsy SEO tools:
+keyword research, search results and shop analysis, listing titles and tags, product research, trending keywords
+and more.
 
 ## Install
 
-In Cursor, add the marketplace `zain-ali-dev/Etsy-SEO-API` and install **eStats Etsy SEO**, or install it from the
+In Cursor, add the marketplace `zain-ali-dev/Etsy-SEO-API` and install **Etsy SEO by eStats**, or install it from the
 Cursor Marketplace once it's listed there.
 
 ## Sign in

@@ -1,18 +1,18 @@
-# eStats Etsy SEO plugin
+# Etsy SEO by eStats
 
-Connects your AI assistant to the [eStats](https://estats.info) MCP server, which gives it 34 Etsy SEO tools:
-keyword research, search results and shop analysis, listing titles and tags, product research, trending keywords,
-image generation and more.
+Connects your AI assistant to the [eStats](https://estats.info) MCP server, which gives it Etsy SEO tools:
+keyword research, search results and shop analysis, listing titles and tags, product research, trending keywords
+and more.
 
 ## Install
 
-**Codex:** add this repository as a plugin marketplace, then install **eStats Etsy SEO** from the plugin list:
+**Codex:** add this repository as a plugin marketplace, then install **Etsy SEO by eStats** from the plugin list:
 
 ```
 codex plugin marketplace add zain-ali-dev/Etsy-SEO-API
 ```
 
-**ChatGPT:** install **eStats Etsy SEO** from the ChatGPT plugin directory once it's listed there. Until then, add
+**ChatGPT:** install **Etsy SEO by eStats** from the ChatGPT plugin directory once it's listed there. Until then, add
 `https://estats.info/mcp` as a custom connector (see the [MCP setup guide](https://github.com/zain-ali-dev/Etsy-SEO-API/blob/main/docs/mcp.md#chatgpt-connectors)).
 
 ## Sign in

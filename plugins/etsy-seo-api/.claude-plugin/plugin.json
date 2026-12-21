@@ -1,7 +1,8 @@
 {
-  "name": "etsy-seo-api",
+  "name": "estats-etsy-seo",
+  "displayName": "Etsy SEO by eStats",
   "version": "1.0.0",
-  "description": "eStats Etsy SEO tools over MCP: keyword research, SERP and shop analysis, listing titles and tags, product research, image generation and more (34 tools).",
+  "description": "eStats Etsy SEO tools over MCP: keyword research, SERP and shop analysis, listing titles and tags and product research.",
   "icon": "./.claude-plugin/icon.png",
   "author": {
     "name": "eStats",

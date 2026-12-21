@@ -74,7 +74,7 @@ This repository also holds plugins that connect the eStats MCP server. You sign 
 
 | Agent | Plugin folder | Install |
 |---|---|---|
-| Claude Code | [`plugins/etsy-seo-api`](plugins/etsy-seo-api) | `/plugin install etsy-seo-api --marketplace zain-ali-dev/Etsy-SEO-API` |
+| Claude Code | [`plugins/etsy-seo-api`](plugins/etsy-seo-api) | `/plugin install estats-etsy-seo --marketplace zain-ali-dev/Etsy-SEO-API` |
 | Cursor | [`plugins/etsy-seo-api-cursor`](plugins/etsy-seo-api-cursor) | add the marketplace `zain-ali-dev/Etsy-SEO-API` in Cursor |
 | Codex and ChatGPT | [`plugins/etsy-seo-api-openai`](plugins/etsy-seo-api-openai) | `codex plugin marketplace add zain-ali-dev/Etsy-SEO-API` |
 | Gemini CLI | [`gemini-extension.json`](gemini-extension.json) | `gemini extensions install https://github.com/zain-ali-dev/Etsy-SEO-API` |

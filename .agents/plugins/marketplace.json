@@ -1,11 +1,11 @@
 {
-  "name": "etsy-seo-api",
+  "name": "estats-etsy-seo",
   "interface": {
-    "displayName": "eStats Etsy SEO"
+    "displayName": "Etsy SEO by eStats"
   },
   "plugins": [
     {
-      "name": "etsy-seo-api",
+      "name": "estats-etsy-seo",
       "source": {
         "source": "local",
         "path": "./plugins/etsy-seo-api-openai"
