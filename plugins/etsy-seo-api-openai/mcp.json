@@ -1,0 +1,26 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "estats": {
+      "type": "streamable-http",
+      "url": "https://estats.info/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://estats.info/oauth/authorize",
+            "tokenUrl": "https://estats.info/oauth/token",
+            "registrationUrl": "https://estats.info/oauth/register",
+            "client": {
+              "mode": "dcr"
+            },
+            "resource": "https://estats.info/mcp",
+            "baseScopes": [
+              "mcp"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

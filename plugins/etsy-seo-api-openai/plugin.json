@@ -1,0 +1,45 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "etsy-seo-api",
+  "version": "1.0.0",
+  "description": "eStats Etsy SEO tools over MCP: keyword research, SERP and shop analysis, listing titles and tags, product research, image generation and more (34 tools).",
+  "author": {
+    "name": "eStats",
+    "url": "https://estats.info"
+  },
+  "homepage": "https://estats.info",
+  "repository": "https://github.com/zain-ali-dev/Etsy-SEO-API",
+  "license": "MIT",
+  "keywords": [
+    "etsy",
+    "seo",
+    "keywords",
+    "mcp",
+    "ecommerce"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "eStats Etsy SEO",
+        "shortDescription": "Etsy keyword, shop and listing research",
+        "longDescription": "eStats Etsy SEO tools over MCP: keyword research, SERP and shop analysis, listing titles and tags, product research, image generation and more (34 tools).",
+        "developerName": "eStats",
+        "category": "Productivity",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "websiteURL": "https://estats.info",
+        "privacyPolicyURL": "https://estats.info/privacy",
+        "termsOfServiceURL": "https://estats.info/terms",
+        "defaultPrompt": [
+          "Research the Etsy keyword \"personalized dog collar\" and write a title and 13 tags for my listing.",
+          "Analyze the Etsy shop ExampleShopName and tell me which listings make the most money."
+        ],
+        "brandColor": "#EA580C",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

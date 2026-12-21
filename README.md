@@ -69,21 +69,15 @@ Then ask: *"Research the Etsy keyword personalized necklace and write 13 tags fo
 
 ### Install as a plugin
 
-This repository also holds a plugin, in [`plugins/etsy-seo-api`](plugins/etsy-seo-api). It connects the eStats MCP server, and you sign in with **Sign in with eStats** (OAuth) the first time a tool runs, so there's no key to paste.
+This repository also holds plugins that connect the eStats MCP server. You sign in with **Sign in with eStats**
+(OAuth) the first time a tool runs, so there's no key to paste.
 
-**Claude Code:**
-
-```
-/plugin install etsy-seo-api --marketplace zain-ali-dev/Etsy-SEO-API
-```
-
-**Gemini CLI:**
-
-```bash
-gemini extensions install https://github.com/zain-ali-dev/Etsy-SEO-API
-```
-
-Cursor and Codex read the same plugin from `.cursor-plugin/` and `.codex-plugin/`.
+| Agent | Plugin folder | Install |
+|---|---|---|
+| Claude Code | [`plugins/etsy-seo-api`](plugins/etsy-seo-api) | `/plugin install etsy-seo-api --marketplace zain-ali-dev/Etsy-SEO-API` |
+| Cursor | [`plugins/etsy-seo-api-cursor`](plugins/etsy-seo-api-cursor) | add the marketplace `zain-ali-dev/Etsy-SEO-API` in Cursor |
+| Codex and ChatGPT | [`plugins/etsy-seo-api-openai`](plugins/etsy-seo-api-openai) | `codex plugin marketplace add zain-ali-dev/Etsy-SEO-API` |
+| Gemini CLI | [`gemini-extension.json`](gemini-extension.json) | `gemini extensions install https://github.com/zain-ali-dev/Etsy-SEO-API` |
 
 ## Same tools, two ways
 

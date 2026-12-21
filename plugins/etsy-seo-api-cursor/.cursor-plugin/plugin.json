@@ -1,5 +1,6 @@
 {
   "name": "etsy-seo-api",
+  "displayName": "eStats Etsy SEO",
   "version": "1.0.0",
   "description": "eStats Etsy SEO tools over MCP: keyword research, SERP and shop analysis, listing titles and tags, product research, image generation and more (34 tools).",
   "author": {
@@ -7,9 +8,9 @@
     "url": "https://estats.info"
   },
   "homepage": "https://estats.info",
-  "privacyPolicyUrl": "https://estats.info/privacy",
   "repository": "https://github.com/zain-ali-dev/Etsy-SEO-API",
   "license": "MIT",
+  "logo": "assets/logo.png",
   "keywords": [
     "etsy",
     "seo",
@@ -17,5 +18,12 @@
     "mcp",
     "ecommerce"
   ],
-  "mcpServers": "./plugins/etsy-seo-api/.mcp.json"
+  "category": "integrations",
+  "tags": [
+    "mcp",
+    "etsy",
+    "seo",
+    "ecommerce"
+  ],
+  "mcpServers": "./mcp.json"
 }
