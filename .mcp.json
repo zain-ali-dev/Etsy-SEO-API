@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "estats": {
+      "type": "http",
+      "url": "https://estats.info/mcp"
+    }
+  }
+}

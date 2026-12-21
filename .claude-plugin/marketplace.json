@@ -1,0 +1,15 @@
+{
+  "name": "etsy-seo-api",
+  "description": "eStats Etsy SEO plugin for Claude Code and other AI agents.",
+  "owner": {
+    "name": "eStats",
+    "url": "https://estats.info"
+  },
+  "plugins": [
+    {
+      "name": "etsy-seo-api",
+      "source": "./",
+      "description": "eStats Etsy SEO tools over MCP: keyword research, SERP and shop analysis, listing titles and tags, product research, image generation and more."
+    }
+  ]
+}

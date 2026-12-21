@@ -67,6 +67,24 @@ claude mcp add --transport http estats https://estats.info/mcp --header "Authori
 
 Then ask: *"Research the Etsy keyword personalized necklace and write 13 tags for my listing."*
 
+### Install as a plugin
+
+This repository is also a plugin. It connects the eStats MCP server, and you sign in with **Sign in with eStats** (OAuth) the first time a tool runs, so there's no key to paste.
+
+**Claude Code:**
+
+```
+/plugin install etsy-seo-api --marketplace zain-ali-dev/Etsy-SEO-API
+```
+
+**Gemini CLI:**
+
+```bash
+gemini extensions install https://github.com/zain-ali-dev/Etsy-SEO-API
+```
+
+Cursor and Codex read the same plugin from `.cursor-plugin/` and `.codex-plugin/`.
+
 ## Same tools, two ways
 
 | | REST API | MCP |
