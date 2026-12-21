@@ -54,7 +54,7 @@ eStats is an independent tool for Etsy sellers. It is not made by or affiliated 
 
 ## Tools
 
-30 tools. "Writes" means the tool changes something in the user's eStats account. Most tools use the user's plan credits.
+28 tools. "Writes" means the tool changes something in the user's eStats account. Most tools use the user's plan credits.
 
 | Tool | What it does | Writes |
 |---|---|---|
@@ -64,8 +64,6 @@ eStats is an independent tool for Etsy sellers. It is not made by or affiliated 
 | `trending_keywords` | Keywords trending on Etsy now, with growth and a 0-100 opportunity score | no |
 | `find_opportunities` | Related keywords ranked by opportunity score | no |
 | `keyword_gap` | Tags competitor shops use on their best sellers that your shop doesn't | no |
-| `google_trends` | Google search interest for a keyword: direction, peak, regions, related searches | no |
-| `erank_keyword` | Search volume, competition and trend from eRank (Etsy, Amazon or eBay) | no |
 | `analyze_listing` | Title, tags, price, views, favorites, estimated sales and SEO details of a listing | no |
 | `analyze_shop` | Sales, revenue estimates, reviews and top listings of a shop | no |
 | `find_competitor_shops` | Leading Etsy shops for a search phrase | no |
@@ -89,7 +87,7 @@ eStats is an independent tool for Etsy sellers. It is not made by or affiliated 
 | `get_automation_run` | Status and output of an automation run | no |
 | `get_usage` | The user's plan and remaining uses of each tool | no |
 
-Not offered on this endpoint: `generate_image`, `get_generated_images`, `remove_synthid` and `check_synthid_removal`.
+Not offered on this endpoint: `generate_image`, `get_generated_images`, `remove_synthid`, `check_synthid_removal`, and the third-party keyword tools `erank_keyword` and `google_trends`.
 
 ## Test account for reviewers
 
