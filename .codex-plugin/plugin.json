@@ -17,5 +17,5 @@
     "mcp",
     "ecommerce"
   ],
-  "mcpServers": "./.mcp.json"
+  "mcpServers": "./plugins/etsy-seo-api/.mcp.json"
 }

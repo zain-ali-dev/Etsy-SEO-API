@@ -8,7 +8,7 @@
   "plugins": [
     {
       "name": "etsy-seo-api",
-      "source": "./",
+      "source": "./plugins/etsy-seo-api",
       "description": "eStats Etsy SEO tools over MCP: keyword research, SERP and shop analysis, listing titles and tags, product research, image generation and more."
     }
   ]

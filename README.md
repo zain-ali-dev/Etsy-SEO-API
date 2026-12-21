@@ -69,7 +69,7 @@ Then ask: *"Research the Etsy keyword personalized necklace and write 13 tags fo
 
 ### Install as a plugin
 
-This repository is also a plugin. It connects the eStats MCP server, and you sign in with **Sign in with eStats** (OAuth) the first time a tool runs, so there's no key to paste.
+This repository also holds a plugin, in [`plugins/etsy-seo-api`](plugins/etsy-seo-api). It connects the eStats MCP server, and you sign in with **Sign in with eStats** (OAuth) the first time a tool runs, so there's no key to paste.
 
 **Claude Code:**
 
